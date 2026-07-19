@@ -185,6 +185,14 @@ The test suite mocks HTTP with [respx](https://lundberg.github.io/respx/) — no
 network or API key required. Set `JOBSPIPE_API_KEY` to additionally run the live
 smoke test.
 
+## Resources
+
+- [JobsPipe API docs](https://docs.jobspipe.dev)
+- [JobsPipe developer portal](https://jobspipe.dev/developers)
+- [JobsPipe OpenAPI spec](https://jobspipe.dev/openapi)
+- [JobsPipe MCP server](https://jobspipe.dev/mcp-server)
+- [API authentication](https://docs.jobspipe.dev/authentication)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
