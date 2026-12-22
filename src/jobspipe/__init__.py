@@ -1,6 +1,6 @@
 """JobsPipe Python SDK.
 
-Every job posting, one API. Search millions of live jobs from 30+ sources
+Every job posting, one API. Search millions of live jobs from 60+ sources
 (LinkedIn, Y Combinator, company career pages, ...) normalized into one clean
 schema, plus website tech-stack detection.
 

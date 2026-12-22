@@ -4,9 +4,11 @@
 [![Python versions](https://img.shields.io/pypi/pyversions/jobspipe.svg)](https://pypi.org/project/jobspipe/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
 The official Python library for the [JobsPipe API](https://jobspipe.dev).
 
-Every job posting, one API. Search millions of live jobs from 30+ sources
+Every job posting, one API. Search millions of live jobs from 60+ sources
 (LinkedIn, Y Combinator, company career pages, and more), normalized into one
 clean schema — plus website tech-stack detection.
 

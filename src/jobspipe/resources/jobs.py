@@ -94,7 +94,7 @@ class JobsResource:
         job_ids: Optional[Sequence[str]] = None,
         **extra: Any,
     ) -> JobSearchResponse:
-        """Search live job postings from 30+ sources, normalized into one schema.
+        """Search live job postings from 60+ sources, normalized into one schema.
 
         All filters are optional and combine with AND. ``*_or`` filters match any
         of the supplied values. Pass ``include_total_results=True`` to populate
